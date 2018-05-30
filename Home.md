@@ -6,9 +6,9 @@ The CUAR capsule is currently comprised of
 * Hydrophone
 * Holograms 4g (low power) Nova USB modem for cellular IoT (replaced previously used Adafruit Fona 808) 
 * 12v 5AH Duracell Deep Cycle Battery
-*Adafruit Ultimate GPS Breakout
-* Adafruit Ihgh Accuracy I2C temperature sensor
-* generic 10 amp Solar Controller
+* Adafruit Ultimate GPS Breakout
+* Adafruit High Accuracy I2C temperature sensor
+* generic 10 amp solar controller
 
 
 During our first test in May 2018, the CUAR capsule was deployed approximately 100 ft from the SR-520 floating bridge and programmed to record for 15 minutes. A second audio sample, also 15 minutes in duration, was taken far from the bridge; these two samples were later compared to each other using the fast-Fourier-transform to observer the differences. Our first test confirms our hypothesis that the intensity of low frequency noise is much greater in areas closer to the bridge (purple) when compared to far away from the bridge (black). 
